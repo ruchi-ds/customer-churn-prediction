@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+
+[**Open Customer Churn Prediction App →**](https://customer-churn-predictiongit-iagwfpc6bqegyvdcterchm.streamlit.app/)
+
 # Customer Churn Prediction System
 
 An end-to-end machine learning project for predicting customer churn risk and identifying customers who may require proactive retention efforts.
